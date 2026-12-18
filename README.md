@@ -34,6 +34,11 @@
 - [В. Т. Ларин — Аналоговая электроника](<books/Аналоговая электроника (Ларин).pdf>)
 - [Е. И. Манаев — Основы радиоэлектроники](<books/Основы радиоэлектроники (Манаев).djvu>)
 
+### Статьи All About Circuits
+
+- Лекция 12. [Квадратурный ЧМ-детектор: принцип действия и реализация](https://www.allaboutcircuits.com/technical-articles/basic-principles-and-implementation-of-the-quadrature-fm-demodulator/)
+- Лекция 14. [Нелинейный анализ ФАПЧ (PLL): модели фазового детектора и генератора, управляемого напряжением](https://www.allaboutcircuits.com/technical-articles/foundations-for-pll-nonlinear-analysis-modeling-the-phase-detector-and-vco/)
+
 В репозитории публикуются только готовые учебные материалы. Исходники
 презентаций и промежуточные результаты сборки здесь не размещаются.
 
